@@ -1,0 +1,55 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: yellow;
+    height: 10vh;
+}
+
+footer {
+    background-color: greenyellow;
+    height: 10vh;
+}
+
+.satu {
+    background-color: orange;
+    height: 100%;
+}
+
+.dua {
+    background-color: lightskyblue;
+    height: 100%;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    height: 80vh;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.header-grid.div {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+}
+
+p {
+    font-weight: 800;
+}
+
+* {
+    margin: 0;
+}

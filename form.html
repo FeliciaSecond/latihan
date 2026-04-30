@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+    <style>
+        .text-input {
+            border-color: lightgray;
+            padding: 8px;
+            width: 90%;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Form Pendaftaran</legend>
+
+            <table cellspacing="5px" border="0px">
+                <tr>
+                    <td><b>Foto Mahasiswa</b></td>
+                    <td>
+                        <img src="img/Galaxy.jpg" alt="Foto Mahasiswa" width="16px">
+                        <br>
+                        <input type="file">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>NIK / Warga Negara *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="NIK / No KTP">
+                    </td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="Warga Negara">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Nama Lengkap *</b></td>
+                    <td colspan="2">
+                        <input type="text" class="text-input" placeholder="Nama Lengkap">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Tempat, Tgl Lahir *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="Tempat Lahir">
+                        
+                    </td>
+                    <td>
+                        <input type="datetime-local" class="text-input"  placeholder="Tanggal Lahir (dd-mm-yyyy)">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Agama / Kelamin *</b></td>
+                    <td>
+                        <select name="" id="" class="text-input">
+                            <option>- Pilih Agama / Kepercayaan -</option>
+                            <option>Katolik</option>
+                            <option>Kristen</option>
+                            <option>Islam</option>
+                            <option>Buddha</option>
+                            <option>Hindu</option>
+                            <option>Kong Hu Cu</option>
+                        </select>
+                        
+                    </td>
+
+                    <td>
+                        <input type="radio" name="jK">
+                        <label>Laki-laki</label>
+
+                        <input type="radio" name="jK">
+                        <label>Perempuan</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Email / No WA *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="Email">
+                        
+                    </td>
+
+                    <td>
+                        <input type="text" class="text-input" placeholder="No WhatsApp">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>No Telepon / HP *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="No Telepon">
+                        
+                    </td>
+
+                    <td>
+                        <input type="text" class="text-input" placeholder="No Handphone">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Alamat KTP *</b></td>
+                    <td colspan="2">
+                        <input type="text" class="text-input" style="height: 80px;" placeholder="Alamat Asal (Sesuai KTP)">
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td><b>Kel / Kec KTP *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="Kelurahan KTP">
+                        
+                    </td>
+
+                    <td>
+                        <input type="text" class="text-input" placeholder="Kecamatan KTP">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Kab.Kota / Prov KTP *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="Kabupaten / Kota KTP">
+                        
+                    </td>
+
+                    <td>
+                        <input type="text" class="text-input" placeholder="Provinsi KTP">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>RT/RW / Kode Pos KTP *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="RT/RW KTP">
+                        
+                    </td>
+
+                    <td>
+                        <input type="text" class="text-input" placeholder="Kode Pos KTP">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Alamat Sekitar PTK *</b></td>
+                    <td colspan="2">
+                        <input type="text" class="text-input" style="height: 80px;" placeholder="Alamat Sekitar Pontianak">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Kel / Kec PTK *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="Kelurahan Sekitar Pontianak">
+                        
+                    </td>
+
+                    <td>
+                        <input type="text" class="text-input" placeholder="Kecamatan Sekitar Pontianak">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>Kab.Kota / Prov Sekitar PTK *</b></td>
+                    <td colspan="2">
+                        <input type="text" class="text-input" placeholder="Kabupaten / Kota Sekitar Pontianak">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><b>RT/RW / Kode Pos PTK *</b></td>
+                    <td>
+                        <input type="text" class="text-input" placeholder="RT/RW Sekitar Pontianak">
+                        
+                    </td>
+
+                    <td>
+                        <input type="text" class="text-input" placeholder="Kode Pos Sekitar Pontianak">
+                    </td>
+                </tr>
+
+                
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
